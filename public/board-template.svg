@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1445 936" role="img" aria-label="Brachial plexus board">
+  <defs>
+    <linearGradient id="boardBg" x1="0%" x2="100%" y1="0%" y2="100%">
+      <stop offset="0%" stop-color="#18315f" />
+      <stop offset="55%" stop-color="#0f2042" />
+      <stop offset="100%" stop-color="#071224" />
+    </linearGradient>
+    <pattern id="grain" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M0 4h8" stroke="rgba(255,255,255,0.04)" stroke-width="1" />
+    </pattern>
+    <filter id="softGlow">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <style>
+      .title { fill: rgba(255,255,255,0.95); font-size: 42px; font-family: "Trebuchet MS", sans-serif; }
+      .root { font-size: 34px; font-weight: 700; font-family: "Trebuchet MS", sans-serif; }
+      .c5 { fill: #ff4646; }
+      .c6 { fill: #9ec73b; }
+      .c7 { fill: #8f56d9; }
+      .c8 { fill: #2eb9ff; }
+      .t1 { fill: #ffef46; }
+      .white-labels text { fill: white; font-size: 13px; font-weight: 600; font-family: "Trebuchet MS", sans-serif; }
+      .white-labels .nerve { font-size: 18px; }
+      .vertical { writing-mode: vertical-rl; }
+    </style>
+  </defs>
+  <rect width="1445" height="936" fill="url(#boardBg)" />
+  <rect width="1445" height="936" fill="url(#grain)" opacity="0.45" />
+
+  <text x="1110" y="54" class="title">Brachial Plexus</text>
+
+  <text x="80" y="140" class="root c5">C5</text>
+  <text x="80" y="347" class="root c6">C6</text>
+  <text x="82" y="455" class="root c7">C7</text>
+  <text x="80" y="597" class="root c8">C8</text>
+  <text x="90" y="816" class="root t1">T1</text>
+
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#softGlow)">
+    <g stroke="#ff5a1e" stroke-width="5">
+      <path d="M140 110 L180 170 L180 468" />
+      <path d="M180 170 L220 205 L820 205" />
+      <path d="M220 205 L255 114" />
+      <path d="M310 205 L335 115" />
+      <path d="M335 205 L405 205 L430 113" />
+      <path d="M310 205 L360 440 L760 440 L840 360 L920 360" />
+      <path d="M760 440 L866 565 L965 565 L985 530" />
+    </g>
+    <g stroke="#8ebf45" stroke-width="5">
+      <path d="M120 280 L180 220 L180 460" />
+      <path d="M180 220 L220 205 L810 205" />
+      <path d="M220 205 L250 117" />
+      <path d="M310 205 L333 285" />
+      <path d="M333 205 L405 205 L427 113" />
+      <path d="M310 205 L357 438 L758 438 L842 365 L920 365" />
+      <path d="M760 440 L865 555 L1070 555 L1088 495" />
+    </g>
+    <g stroke="#6f2ca1" stroke-width="5">
+      <path d="M48 425 L200 425 L200 875" />
+      <path d="M200 425 L392 425 L392 215 L809 215" />
+      <path d="M760 215 L848 450 L1038 450 L1055 390" />
+      <path d="M760 425 L848 450 L1178 450 L1198 388" />
+      <path d="M760 425 L847 566 L1155 566 L1175 504" />
+    </g>
+    <g stroke="#1992ff" stroke-width="5">
+      <path d="M48 560 L135 655 L486 655 L578 655 L668 510" />
+      <path d="M487 655 L1048 655 L1072 725" />
+      <path d="M578 655 L676 448" />
+      <path d="M676 448 L760 430 L1154 430" />
+      <path d="M760 430 L860 430 L883 355" />
+      <path d="M760 430 L865 566 L1262 566 L1283 490" />
+    </g>
+    <g stroke="#fff100" stroke-width="5">
+      <path d="M42 768 L136 655 L582 655 L672 655 L748 565" />
+      <path d="M136 655 L82 710" />
+      <path d="M310 655 L390 430 L580 430 L672 430 L748 430" />
+      <path d="M582 655 L676 448" />
+      <path d="M748 430 L1148 430 L1168 360" />
+      <path d="M748 565 L1048 565 L1065 500" />
+      <path d="M748 565 L1160 565 L1180 510" />
+      <path d="M1048 655 L1070 725" />
+      <path d="M1148 655 L1172 728" />
+    </g>
+  </g>
+
+  <g class="white-labels">
+    <text x="388" y="178" transform="rotate(-72 388 178)">Suprascapular n.</text>
+    <text x="146" y="135" transform="rotate(74 146 135)">Dorsal Scapular n.</text>
+    <text x="360" y="190" transform="rotate(-74 360 190)">Lateral Pectoral n.</text>
+    <text x="710" y="145" class="nerve">Musculocutaneous n.</text>
+    <text x="620" y="465" class="nerve" transform="rotate(-49 620 465)">Axillary n.</text>
+    <text x="742" y="470" class="nerve" transform="rotate(52 742 470)">Radial n.</text>
+    <text x="760" y="438" class="nerve">Median n.</text>
+    <text x="830" y="708" class="nerve">Ulnar n.</text>
+    <text x="80" y="790" class="nerve vertical">Long Thoracic n.</text>
+    <text x="353" y="548" transform="rotate(82 353 548)">Upper Subscapular n.</text>
+    <text x="488" y="548" transform="rotate(81 488 548)">Thoracodorsal n.</text>
+    <text x="560" y="545" transform="rotate(79 560 545)">Lower Subscapular n.</text>
+    <text x="329" y="778" transform="rotate(75 329 778)">Medial Pectoral n.</text>
+    <text x="494" y="775" transform="rotate(75 494 775)">Medial Cutaneous n. of Forearm</text>
+    <text x="580" y="766" transform="rotate(75 580 766)">Medial Cutaneous n. of Arm</text>
+    <text x="1118" y="684" transform="rotate(-73 1118 684)">Deep Ulnar n.</text>
+    <text x="1078" y="707">Superficial Ulnar n.</text>
+    <text x="1112" y="530" transform="rotate(-81 1112 530)">Deep Radial n.</text>
+    <text x="1095" y="445">Ant. Interosseous n.</text>
+    <text x="1140" y="450">Recurrent b.</text>
+    <text x="1162" y="565">Post. Interosseous n.</text>
+  </g>
+</svg>
